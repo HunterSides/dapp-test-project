@@ -27,7 +27,7 @@
         "node-polyfill-webpack-plugin": "^1.1.4",
         "npm-run-all": "^4.1.3",
         "ui": "git+https://github.com/esportsplus/ui.git",
-        "webpack": "^5.22.0",
+        "webpack": "^5.104.1",
         "webpack-cli": "^4.5.0"
     },
     "name": "dapp-audio-uploader",
